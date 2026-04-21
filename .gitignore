@@ -1,0 +1,10 @@
+data/
+__pycache__/
+*.pyc
+*.pyo
+temp_uploads/
+*.pt
+*.pth
+.vscode/
+venv/
+env/
